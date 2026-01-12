@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ChronoJournal Privacy Policy - How we protect your data">
+    <title>Privacy Policy - ChronoJournal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            color-scheme: light dark;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background: #ffffff;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: #0f172a;
+                color: #e5e7eb;
+            }
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        nav {
+            background: white;
+            border-bottom: 1px solid #e5e7eb;
+            padding: 0 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            nav {
+                background: #1e293b;
+                border-bottom-color: #334155;
+            }
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav li {
+            border-right: 1px solid #e5e7eb;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            nav li {
+                border-right-color: #334155;
+            }
+        }
+
+        nav li:last-child {
+            border-right: none;
+        }
+
+        nav a {
+            display: block;
+            padding: 1rem 1.5rem;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        nav a:hover {
+            background: #f3f4f6;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            nav a:hover {
+                background: #334155;
+            }
+        }
+
+        nav a.active {
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #667eea;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #374151;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            h3 {
+                color: #cbd5e1;
+            }
+        }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-box {
+            background: #f0f4ff;
+            border-left: 4px solid #667eea;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .contact-box {
+                background: #1e293b;
+                border-left-color: #667eea;
+            }
+        }
+
+        .contact-box h3 {
+            margin-top: 0;
+            color: #667eea;
+        }
+
+        .contact-info {
+            margin: 1rem 0;
+        }
+
+        .contact-info strong {
+            display: block;
+            margin-bottom: 0.25rem;
+            color: #374151;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .contact-info strong {
+                color: #cbd5e1;
+            }
+        }
+
+        .contact-info a {
+            color: #667eea;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .highlight {
+            background: #fef3c7;
+            padding: 1.25rem;
+            border-radius: 6px;
+            margin: 1rem 0;
+            border-left: 4px solid #f59e0b;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .highlight {
+                background: #78350f;
+                border-left-color: #f59e0b;
+            }
+        }
+
+        code {
+            background: #f3f4f6;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-family: "Monaco", "Courier New", monospace;
+            font-size: 0.9em;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            code {
+                background: #1e293b;
+                color: #fbbf24;
+            }
+        }
+
+        .badge {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 0.35rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .badge {
+                background: #1e3a8a;
+                color: #93c5fd;
+            }
+        }
+
+        footer {
+            background: #f9fafb;
+            border-top: 1px solid #e5e7eb;
+            padding: 2rem 1rem;
+            text-align: center;
+            color: #6b7280;
+            margin-top: 4rem;
+            font-size: 0.95rem;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            footer {
+                background: #1e293b;
+                border-top-color: #334155;
+                color: #9ca3af;
+            }
+        }
+
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .table-like {
+            margin: 1rem 0;
+        }
+
+        .table-like dt {
+            font-weight: 600;
+            color: #374151;
+            margin-top: 0.75rem;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .table-like dt {
+                color: #cbd5e1;
+            }
+        }
+
+        .table-like dd {
+            margin-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #6b7280;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .table-like dd {
+                color: #9ca3af;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            nav ul {
+                gap: 0;
+            }
+
+            nav a {
+                padding: 0.75rem 1rem;
+                font-size: 0.95rem;
+            }
+
+            main {
+                padding: 2rem 1rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ChronoJournal Privacy Policy</h1>
+        <p>Your privacy is our priority. Learn how we handle your data.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="#" class="active">Privacy</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="badge">Effective Date: 12 Jan, 2025</div>
+
+        <!-- Introduction -->
+        <section>
+            <h2>Privacy Policy Overview</h2>
+            <p>ChronoJournal ("we," "us," "our," or the "App") is committed to protecting your privacy. This Privacy Policy explains how we handle your information when you use our iOS app.</p>
+            <p><strong>Key Principle:</strong> We do not track you across apps or websites. We do not use third-party analytics. We do not sell your data. Your data belongs to you.</p>
+        </section>
+
+        <!-- What Data We Collect -->
+        <section>
+            <h2>What Data We Collect and Create</h2>
+            <p>ChronoJournal collects only data that <strong>you explicitly enter into the app</strong>:</p>
+            <ul>
+                <li><strong>Hourly Entries:</strong> Time stamps and descriptions of activities you log</li>
+                <li><strong>Categories:</strong> Custom categories you create to organize your entries</li>
+                <li><strong>Spending Data:</strong> Amounts and descriptions of spending you track</li>
+                <li><strong>Weight Data:</strong> Weight entries and dates you log (if you use this feature)</li>
+                <li><strong>Highlights / Comments:</strong> Notes and highlights you add to specific days</li>
+            </ul>
+            <p><strong>We do NOT collect:</strong></p>
+            <ul>
+                <li>Location data or GPS information</li>
+                <li>Health or medical information (beyond what you manually enter)</li>
+                <li>Device identifiers or advertising IDs</li>
+                <li>Browsing history or app usage analytics</li>
+                <li>Biometric data (Face ID/Touch ID is used only for local device authentication)</li>
+            </ul>
+        </section>
+
+        <!-- Where Data is Stored -->
+        <section>
+            <h2>How We Store Your Data</h2>
+
+            <h3>iCloud Sync</h3>
+            <p>ChronoJournal uses Apple CloudKit to sync your data to iCloud. CloudKit stores your data in your personal, private iCloud database—tied exclusively to your Apple ID. Key points:</p>
+            <ul>
+                <li><strong>Ownership:</strong> Your data in CloudKit belongs to your iCloud account, not to us.</li>
+                <li><strong>Privacy:</strong> Apple secures CloudKit data according to their privacy and security standards.</li>
+                <li><strong>No Access:</strong> We cannot access, read, or modify data stored in your CloudKit database.</li>
+            </ul>
+
+            <h3>Backups</h3>
+            <p>If you back up your device to iCloud, your ChronoJournal data on-device may be included in that backup according to Apple's iCloud Backup policies.</p>
+        </section>
+
+        <!-- Data Sharing -->
+        <section>
+            <h2>Data Sharing & Third Parties</h2>
+            <p><strong>We do not share your data with third parties.</strong> Your data is not sold, rented, shared, or disclosed to external companies, advertisers, or analytics providers.</p>
+            <p><strong>Exception - iCloud/CloudKit:</strong> Your data is synced through Apple's CloudKit service. This sync is handled by Apple according to <a href="https://www.apple.com/privacy/" target="_blank">Apple's Privacy Policy</a>. We do not control how Apple processes this data, but Apple does not use CloudKit data for advertising or third-party purposes.</p>
+            <p><strong>Service Providers:</strong> We do not use third-party service providers (e.g., analytics platforms, crash reporting, advertising networks) in ChronoJournal.</p>
+        </section>
+
+        <!-- Security -->
+        <section>
+            <h2>Security</h2>
+            <p>We take security seriously. Here's how your data is protected:</p>
+            <ul>
+                <li><strong>iCloud Security:</strong> CloudKit data is encrypted in transit and at rest by Apple. Apple also provides security controls for your iCloud account.</li>
+                <li><strong>No Network Transmission (Unless iCloud Enabled):</strong> Local data is never transmitted to our servers. We don't run servers that collect app data.</li>
+                <li><strong>App Isolation:</strong> iOS prevents other apps from accessing ChronoJournal's data.</li>
+            </ul>
+            <div class="highlight">
+                <strong>Recommendation:</strong> Protect your iOS device with a strong passcode and enable Face ID or Touch ID. If using iCloud sync, ensure your Apple ID has a strong password and two-factor authentication enabled.
+            </div>
+        </section>
+
+        <!-- Data Retention -->
+        <section>
+            <h2>Data Retention</h2>
+            <p><strong>iCloud Data (CloudKit):</strong> Your data persists in your CloudKit database according to Apple's retention policies. To delete CloudKit data:</p>
+            <ul>
+                <li>Contact support for assistance with full CloudKit data deletion</li>
+                <li>Manage iCloud data through Apple's iCloud settings or account recovery processes</li>
+            </ul>
+            <p><strong>Temporary Data:</strong> We do not retain any temporary data, logs, or session information on our servers.</p>
+        </section>
+
+        <!-- User Rights -->
+        <section>
+            <h2>Your Rights & Choices</h2>
+
+            <h3>Right to Access</h3>
+            <p>You have access to all your data directly within ChronoJournal. Your data is visible and manageable entirely within the app.</p>
+
+            <h3>Right to Correction</h3>
+            <p>You can edit or correct any entry, category, or data point within the app at any time.</p>
+
+            <h3>Right to Deletion</h3>
+            <p>You can delete individual entries or all data by uninstalling the app. For assistance with data deletion (especially iCloud data), contact us at <a href="mailto:chronojournal.app@gmail.com">chronojournal.app@gmail.com</a>.</p>
+
+            <h3>Marketing Communications</h3>
+            <p>We do not send marketing emails or push notifications for promotional purposes.</p>
+        </section>
+
+        <!-- Policy Changes -->
+        <section>
+            <h2>Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy periodically to reflect changes in our practices, technology, legal requirements, or other factors. When we make material changes, we will update the "Effective Date" at the top of this page. Your continued use of ChronoJournal after changes become effective constitutes your acceptance of the updated Privacy Policy.</p>
+            <p>We encourage you to review this policy regularly to stay informed about how we protect your privacy.</p>
+        </section>
+
+        <!-- Contact Section -->
+        <section>
+            <h2>Contact Us</h2>
+            <p>If you have questions, concerns, or requests regarding this Privacy Policy or your data, please reach out:</p>
+            <div class="contact-box">
+                <h3>Privacy & Data Inquiries</h3>
+                <div class="contact-info">
+                    <strong>Email:</strong>
+                    <a href="mailto:chronojournal.app@gmail.com">chronojournal.app@gmail.com</a>
+                </div>
+                <div class="contact-info">
+                    <strong>Developer:</strong>
+                    Karthik Peerlagudem
+                </div>
+                <div class="contact-info">
+                    <strong>Location:</strong>
+                    Australia
+                </div>
+            </div>
+            <p>We aim to respond to privacy-related inquiries within 1–3 business days.</p>
+        </section>
+
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Karthik Peerlagudem. All rights reserved.</p>
+        <p><a href="support.html">Support</a></p>
+    </footer>
+</body>
+</html>
+

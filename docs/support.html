@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ChronoJournal Support - Get help with your daily tracker app">
+    <title>Support - ChronoJournal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            color-scheme: light dark;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background: #ffffff;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: #0f172a;
+                color: #e5e7eb;
+            }
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        nav {
+            background: white;
+            border-bottom: 1px solid #e5e7eb;
+            padding: 0 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            nav {
+                background: #1e293b;
+                border-bottom-color: #334155;
+            }
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav li {
+            border-right: 1px solid #e5e7eb;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            nav li {
+                border-right-color: #334155;
+            }
+        }
+
+        nav li:last-child {
+            border-right: none;
+        }
+
+        nav a {
+            display: block;
+            padding: 1rem 1.5rem;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        nav a:hover {
+            background: #f3f4f6;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            nav a:hover {
+                background: #334155;
+            }
+        }
+
+        nav a.active {
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #667eea;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #374151;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            h3 {
+                color: #cbd5e1;
+            }
+        }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-box {
+            background: #f0f4ff;
+            border-left: 4px solid #667eea;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .contact-box {
+                background: #1e293b;
+                border-left-color: #667eea;
+            }
+        }
+
+        .contact-box h3 {
+            margin-top: 0;
+            color: #667eea;
+        }
+
+        .contact-info {
+            margin: 1rem 0;
+        }
+
+        .contact-info strong {
+            display: block;
+            margin-bottom: 0.25rem;
+            color: #374151;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .contact-info strong {
+                color: #cbd5e1;
+            }
+        }
+
+        .contact-info a {
+            color: #667eea;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .faq-item {
+            background: #f9fafb;
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+            border-radius: 6px;
+            border-left: 3px solid #e5e7eb;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .faq-item {
+                background: #1e293b;
+                border-left-color: #334155;
+            }
+        }
+
+        .faq-item h4 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #374151;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .faq-item h4 {
+                color: #cbd5e1;
+            }
+        }
+
+        .faq-item p {
+            margin-bottom: 0;
+            color: #6b7280;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .faq-item p {
+                color: #9ca3af;
+            }
+        }
+
+        code {
+            background: #f3f4f6;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-family: "Monaco", "Courier New", monospace;
+            font-size: 0.9em;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            code {
+                background: #1e293b;
+                color: #fbbf24;
+            }
+        }
+
+        footer {
+            background: #f9fafb;
+            border-top: 1px solid #e5e7eb;
+            padding: 2rem 1rem;
+            text-align: center;
+            color: #6b7280;
+            margin-top: 4rem;
+            font-size: 0.95rem;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            footer {
+                background: #1e293b;
+                border-top-color: #334155;
+                color: #9ca3af;
+            }
+        }
+
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 0.35rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .badge {
+                background: #1e3a8a;
+                color: #93c5fd;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            nav ul {
+                gap: 0;
+            }
+
+            nav a {
+                padding: 0.75rem 1rem;
+                font-size: 0.95rem;
+            }
+
+            main {
+                padding: 2rem 1rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ChronoJournal Support</h1>
+        <p>We're here to help you get the most out of your daily tracker</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#" class="active">Support</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="badge">App Version: 1.0</div>
+
+        <!-- Quick Contact -->
+        <section>
+            <h2>Get in Touch</h2>
+            <div class="contact-box">
+                <h3>Contact Support</h3>
+                <p>Have a question or facing an issue? We're happy to help. Reach out to us:</p>
+                <div class="contact-info">
+                    <strong>Email:</strong>
+                    <a href="mailto:chronojournal.app@gmail.com">chronojournal.app@gmail.com</a>
+                </div>
+                <p style="margin-top: 1rem; color: #6b7280; font-size: 0.95rem;">
+                    <strong>Response Time:</strong> We aim to respond to all inquiries within 1–3 business days.
+                </p>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section>
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <h4>How does iCloud sync work?</h4>
+                <p>ChronoJournal uses Apple CloudKit to securely sync your data to iCloud. All your entries, categories, and settings are stored in your private iCloud database, tied to your Apple ID.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Who owns my data?</h4>
+                <p>You own all of your data. ChronoJournal stores data on your device using SwiftData, your data is stored in your personal iCloud account managed by Apple.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>What is tracked in the app?</h4>
+                <p>ChronoJournal tracks <strong>only</strong> what you manually enter: hourly activity entries, categories, spending amounts, weight, highlights, comments, and trip expenses within your app. We do not track your location, health data, or any analytics beyond what you explicitly log.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Do you sell or share my data with third parties?</h4>
+                <p>No. Your data is never sold, shared, or sent to third parties. ChronoJournal has no ads, no external analytics, and no data sharing agreements. The only exception is iCloud,your data is handled by Apple's CloudKit service according to Apple's privacy terms.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>What if I find a bug?</h4>
+                <p>Please report bugs by emailing <a href="mailto:chronojournal.app@gmail.com">chronojournal.app@gmail.com</a> with details about what happened, the steps to reproduce it, and your iOS version. Include a screenshot if possible.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>How can I suggest a feature?</h4>
+                <p>We'd love to hear your ideas! Send feature requests to <a href="mailto:chronojournal.app@gmail.com">chronojournal.app@gmail.com</a>. Include details about what you'd like and how it would improve your experience.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Is there a refund policy?</h4>
+                <p>ChronoJournal is free to use. There are no in-app purchases or premium features at this time. In the future, any paid features would follow App Store refund policies.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Will my data be deleted if I don't use the app?</h4>
+                <p>No. Your local data remains on your device indefinitely until you manually delete it or uninstall the app. iCloud data persists in your iCloud account according to Apple's retention policies for CloudKit data.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>How do I export my data?</h4>
+                <p>Currently, ChronoJournal does not have a built-in export feature. For data export requests or to discuss data portability, please contact support at <a href="mailto:chronojournal.app@gmail.com">chronojournal.app@gmail.com</a>.</p>
+            </div>
+        </section>
+
+        <!-- Troubleshooting -->
+        <section>
+            <h2>Troubleshooting</h2>
+
+            <h3>iCloud Sync Issues</h3>
+            <ul>
+                <li><strong>Sync not working:</strong> Ensure you're signed into iCloud in Settings > [Your Name] > iCloud. Check that ChronoJournal has permission to use iCloud in Settings > ChronoJournal > iCloud.</li>
+                <li><strong>Data not appearing on another device:</strong> Ensure iCloud sync is enabled on both devices and you're signed in with the same Apple ID.</li>
+                <li><strong>Slow sync:</strong> Check your internet connection. CloudKit syncs automatically when network is available.</li>
+            </ul>
+
+            <h3>Performance Issues</h3>
+            <ul>
+                <li><strong>App running slowly:</strong> Try restarting the app or rebooting your device.</li>
+                <li><strong>Large datasets:</strong> If you have many years of entries, loading may take longer. This is normal.</li>
+            </ul>
+
+            <h3>Data Concerns</h3>
+            <ul>
+                <li><strong>Missing entries:</strong> Check if you accidentally deleted them. If syncing from iCloud, ensure all devices are synced.</li>
+                <li><strong>Duplicate entries:</strong> This can occur during sync conflicts. Contact support if this persists.</li>
+            </ul>
+        </section>
+
+        <!-- Additional Support -->
+        <section>
+            <h2>Need More Help?</h2>
+            <p>If your question isn't answered above, please don't hesitate to reach out:</p>
+            <div class="contact-box">
+                <div class="contact-info">
+                    <strong>Support Email:</strong>
+                    <a href="mailto:chronojournal.app@gmail.com">chronojournal.app@gmail.com</a>
+                </div>
+                <div class="contact-info">
+                    <strong>Developer:</strong>
+                    Karthik Peerlagudem
+                </div>
+                <div class="contact-info">
+                    <strong>Location:</strong>
+                    Australia
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Karthik Peerlagudem. All rights reserved.</p>
+        <p><a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+</body>
+</html>
+
